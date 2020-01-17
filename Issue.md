@@ -37,7 +37,7 @@ createIssueDTO);
 ## Client API -- CreateIssueDTO Inheritance Tree
 * [DTOBase](#dtobase)
   * [IssueDTOBase](#issuedtobase)
-    * [IssueDTOPropertiesBase](issuedtopropertiesbase)
+    * [IssueDTOPropertiesBase](#issuedtopropertiesbase)
       * [CreateIssueDTO](#createissuedto) 
          
 ### DTOBase<a name="dtobase"></a>
