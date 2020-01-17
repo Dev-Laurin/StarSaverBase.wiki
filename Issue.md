@@ -89,3 +89,21 @@ Member Variables
 * public DateTime SubmittedDate
 * public string EnteredBy
 * public int SeverityID
+
+## Update Issue 
+```c# 
+private static UpdateIssueDTO GenerateTestUpdateIssueDTOInstance()
+{
+    return new UpdateIssueDTO
+    {
+        IssueNumber = 2,
+        SubmittedBy = _testUserID,
+        Subject = "Updated Subject",
+        Description = "Updated Description",
+        Status = "Open",
+        IssueTypeID = 1,
+        PriorityID = 1,
+        OrganizationID = 1,
+    };
+}
+```
