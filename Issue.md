@@ -34,3 +34,49 @@ createIssueDTO);
     return; 
 }
 ```
+## Client API -- CreateIssueDTO 
+* DTOBase
+  * IssueDTOBase
+    * IssueDTOPropertiesBase
+      * CreateIssueDTO 
+         
+### DTOBase 
+Member Variables
+* protected const string ErrorMessageResourceNameForPropertyIsRequiredError;
+* protected const string ErrorMessageResourceNameForPropertyIsInvalidError;
+* protected const string ErrorMessageResourceNameForPropertyIsOutOfRangeError
+* protected const string ErrorMessageResourceNameForPropertyExceedsMaxLength
+
+### IssueDTOBase
+Member Functions
+* IssueDTOBase()
+
+### IssueDTOPropertiesBase
+Member Variables
+* public string SpecialFunction3
+* public string SpecialFunction2
+* public string SpecialFunction1
+* public int DepartmentID
+* public int ClassID
+* public bool ShouldNeverSendEmailForIssue
+* public int OrganizationID
+* public int ProjectID
+* public int SubStatusID
+* public string NextActionTo
+* public DateTime RequiredByDate
+* public DateTime TargetDate
+* public string AssignedTo
+* public string SubmittedBy
+* public string LocationID
+* public int AssetNumber
+* public int PriorityID
+* public int IssueSubType4ID
+* public int IssueSubType3ID
+* public int IssueSubType2ID
+* public int IssueSubTypeID
+* public int IssueTypeID
+* public bool IsDescriptionRichText
+* public string Description
+* public string Subject
+* public string SpecialFunction4
+* public string SpecialFunction5
