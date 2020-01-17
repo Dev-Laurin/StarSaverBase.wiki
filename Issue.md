@@ -18,7 +18,8 @@ using (IssuetrakAPIClient client = new IssuetrakAPIClient(APIKey))
         OrganizationID = 1
     };
     
-    CreateIssueRequest request = new CreateIssueRequest(BaseApiurl, APIVersion, createIssueDTO);
+    CreateIssueRequest request = new CreateIssueRequest(BaseApiurl, APIVersion, 
+createIssueDTO);
     dynamic response = client.CreateIssueAsync(request);
 
     if (response.Result.ResponseObject != null)
