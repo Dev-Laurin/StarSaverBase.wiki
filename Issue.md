@@ -107,3 +107,6 @@ private static UpdateIssueDTO GenerateTestUpdateIssueDTOInstance()
     };
 }
 ```
+### UpdateIssueDTO Inheritance Tree
+* IssueDTOPropertiesBase, IEntityCommon
+  * UpdateIssueDTO
