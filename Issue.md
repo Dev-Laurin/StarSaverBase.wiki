@@ -1,5 +1,5 @@
 # Issue
-## Create an Issue 
+## Create an Issue Example
 ```c#
 //upload new issue
 using (IssuetrakAPIClient client = new IssuetrakAPIClient(APIKey))
@@ -35,12 +35,12 @@ createIssueDTO);
 }
 ```
 ## Client API -- CreateIssueDTO Inheritance Tree
-* DTOBase
+* [DTOBase](#dtobase)
   * IssueDTOBase
     * IssueDTOPropertiesBase
       * CreateIssueDTO 
          
-### DTOBase 
+### DTOBase<a name="dtobase"></a>
 Member Variables
 * protected const string ErrorMessageResourceNameForPropertyIsRequiredError;
 * protected const string ErrorMessageResourceNameForPropertyIsInvalidError;
