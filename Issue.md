@@ -34,7 +34,7 @@ createIssueDTO);
     return; 
 }
 ```
-## Client API -- CreateIssueDTO 
+## Client API -- CreateIssueDTO Inheritance Tree
 * DTOBase
   * IssueDTOBase
     * IssueDTOPropertiesBase
@@ -80,3 +80,12 @@ Member Variables
 * public string Subject
 * public string SpecialFunction4
 * public string SpecialFunction5
+
+### CreateIssueDTO 
+Member Variables
+* public bool ShouldSuppressEmailForCreateOperation
+* public List<CreateNoteWithIssueDTO> Notes
+* public List<CreateIssueUserDefinedFieldDTO> UserDefinedFields
+* public DateTime SubmittedDate
+* public string EnteredBy
+* public int SeverityID
