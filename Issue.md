@@ -36,9 +36,9 @@ createIssueDTO);
 ```
 ## Client API -- CreateIssueDTO Inheritance Tree
 * [DTOBase](#dtobase)
-  * IssueDTOBase
-    * IssueDTOPropertiesBase
-      * CreateIssueDTO 
+  * [IssueDTOBase](#issuedtobase)
+    * [IssueDTOPropertiesBase](issuedtopropertiesbase)
+      * [CreateIssueDTO](#createissuedto) 
          
 ### DTOBase<a name="dtobase"></a>
 Member Variables
@@ -47,11 +47,11 @@ Member Variables
 * protected const string ErrorMessageResourceNameForPropertyIsOutOfRangeError
 * protected const string ErrorMessageResourceNameForPropertyExceedsMaxLength
 
-### IssueDTOBase
+### IssueDTOBase<a name="issuedtobase"></a>
 Member Functions
 * IssueDTOBase()
 
-### IssueDTOPropertiesBase
+### IssueDTOPropertiesBase<a name="issuedtopropertiesbase"></a>
 Member Variables
 * public string SpecialFunction3
 * public string SpecialFunction2
@@ -81,7 +81,7 @@ Member Variables
 * public string SpecialFunction4
 * public string SpecialFunction5
 
-### CreateIssueDTO 
+### CreateIssueDTO<a name="createissuedto"></a>
 Member Variables
 * public bool ShouldSuppressEmailForCreateOperation
 * public List<CreateNoteWithIssueDTO> Notes
