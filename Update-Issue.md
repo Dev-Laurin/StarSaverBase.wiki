@@ -33,6 +33,7 @@ Member Variables
 * public int? SeverityID
 * public DateTime? ResponseTime
 * public bool? IsFirstCallResolution
+
 Member Functions 
 * public UpdateIssueDTO()
 
