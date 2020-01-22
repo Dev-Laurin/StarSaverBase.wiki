@@ -4,4 +4,5 @@
   * [Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Issue)
     * [Create Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Create-Issue)
     * [Update Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Update-Issue)
+    * [Search Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Search-Issue)
 * [Flask](https://github.com/Dev-Laurin/StarSaverBase/wiki/Flask)
