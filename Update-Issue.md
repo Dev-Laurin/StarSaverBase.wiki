@@ -14,11 +14,10 @@ UpdateIssueDTO updatedIssue = new UpdateIssueDTO
 ```
 ### UpdateIssueDTO Inheritance Tree
 * [DTOBase](https://github.com/Dev-Laurin/StarSaverBase/wiki/Issue#dtobase)
-  * [IssueDTOBase](#issuedtobase)
-    * [UpdateIssueDTO](#updateissuedto)
-      * [IssueDTOPropertiesBase](#issuedtopropertiesbase)
-      * [IEntityCommon](#ientitycommon)
-        * [UpdateIssueDTO](#updateissuedto)
+  * [IssueDTOBase](https://github.com/Dev-Laurin/StarSaverBase/wiki/Issue#issuedtobase)
+    * [IssueDTOPropertiesBase](https://github.com/Dev-Laurin/StarSaverBase/wiki/Issue#issuedtopropertiesbase)
+    * [IEntityCommon](#ientitycommon)
+      * [UpdateIssueDTO](#updateissuedto)
 
 ### UpdateIssueDTO<a name="updateissuedto"></a>
 Member Variables
