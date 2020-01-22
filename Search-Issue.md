@@ -1,4 +1,5 @@
 # Search Issue
+This example searches for an issue that doesn't have an id of 122 and has "volatility" in its description. 
 ```c#
 SearchIssueDTO searchIssue = new SearchIssueDTO
 {
@@ -48,5 +49,20 @@ SearchIssueDTO searchIssue = new SearchIssueDTO
     }
 };
 ```
-The above example searches for an issue that doesn't have an id of 122 and has "volatility" in its description. 
+## Client API -- SearchIssueDTO Inheritance Tree
+* [DTOBase](https://github.com/Dev-Laurin/StarSaverBase/wiki/Create-Issue#dtobase) 
+  * [SearchQueryDTOBase](#searchquerydtobase)
+    * [SearchIssueDTO](#searchissuedto)
 
+### SearchIssueDTO<a name="searchissuedto"></a>
+Member Variables
+* public bool CanIncludeNotes
+
+### SearchQueryDTOBase<a name="searchquerydtobase"></a>
+Member Variables
+* public List<SearchQuerySetDTO> QueryingOrderingDefinitions
+* public List<SearchQueryOrderingDTO> QueryOrderingDefinitions
+* public int PageIndex
+* public int PageSize
+Member Functions
+* public override string ToString()
