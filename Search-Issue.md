@@ -1,6 +1,6 @@
 # Search Issue
 ```c#
-return new SearchIssueDTO
+SearchIssueDTO searchIssue = new SearchIssueDTO
 {
     // Don't include notes in the Issue result set.
     CanIncludeNotes = false,
