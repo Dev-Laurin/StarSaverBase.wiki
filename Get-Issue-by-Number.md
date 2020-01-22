@@ -1,11 +1,8 @@
 ## Example
 ```c# 
-using (var client = new IssuetrakAPIClient(APIKey))
-{
-    var request = new GetIssueForIssueNumberRequest(BaseApiurl, APIVersion, issueNumber, shouldIncludeNotes);
+var request = new GetIssueForIssueNumberRequest(BaseApiurl, APIVersion, issueNumber, shouldIncludeNotes);
 
-    var response = await client.GetIssueForIssueNumberAsync(request);
+var response = await client.GetIssueForIssueNumberAsync(request);
 
-    WriteAPIResponseToOutput("GetIssueForIssueNumberAsync", response);
-}
+WriteAPIResponseToOutput("GetIssueForIssueNumberAsync", response);
 ```
