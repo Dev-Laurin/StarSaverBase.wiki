@@ -5,5 +5,5 @@
     * [Create Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Create-Issue)
     * [Update Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Update-Issue)
     * [Search Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Search-Issue)
-    * [Get Issue By Number](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak---Getting-Started)
+    * [Get Issue By Number](https://github.com/Dev-Laurin/StarSaverBase/wiki/Get-Issue-by-Number)
 * [Flask](https://github.com/Dev-Laurin/StarSaverBase/wiki/Flask)
