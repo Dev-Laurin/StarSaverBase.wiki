@@ -1,0 +1,1 @@
+Issues are an object within IssueTrak. It could be visualized as an electronic ticket. It can be opened, closed, in progress, with a high priority or low priority, with subtypes, assigned to a user, submitted by a user, containing notes and attachments, etc.  
