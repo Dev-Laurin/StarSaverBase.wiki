@@ -1,4 +1,4 @@
-## Create an Issue Example
+## Example
 ```c#
 //upload new issue
 CreateIssueDTO createIssueDTO = new CreateIssueDTO()
