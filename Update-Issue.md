@@ -1,4 +1,3 @@
-## Update Issue 
 ```c# 
 UpdateIssueDTO updatedIssue = new UpdateIssueDTO
 {
