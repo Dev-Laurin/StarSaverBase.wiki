@@ -108,5 +108,30 @@ private static UpdateIssueDTO GenerateTestUpdateIssueDTOInstance()
 }
 ```
 ### UpdateIssueDTO Inheritance Tree
-* IssueDTOPropertiesBase, IEntityCommon
-  * UpdateIssueDTO
+* [DTOBase](#dtobase)
+  * [IssueDTOBase](#issuedtobase)
+    * [UpdateIssueDTO](#updateissuedto)
+      * [IssueDTOPropertiesBase](#issuedtopropertiesbase)
+      * [IEntityCommon](#ientitycommon)
+        * [UpdateIssueDTO](#updateissuedto)
+
+### UpdateIssueDTO<a name="updateissuedto"></a>
+Member Variables
+* public int ID
+* public int IssueNumber
+* public string IssueSolution
+* public string Status
+* public string ClosedBy
+* public DateTime? ClosedDate
+* public int? CauseID
+* public bool ShouldSuppressEmailForUpdateOperation
+* public List<UpdateIssueUserDefinedFieldDTO> UserDefinedFields
+* public int? SeverityID
+* public DateTime? ResponseTime
+* public bool? IsFirstCallResolution
+Member Functions 
+* public UpdateIssueDTO()
+
+### IEntityCommon
+Member Variables
+* int ID 
