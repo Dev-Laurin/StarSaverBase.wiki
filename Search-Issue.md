@@ -64,5 +64,6 @@ Member Variables
 * public List<SearchQueryOrderingDTO> QueryOrderingDefinitions
 * public int PageIndex
 * public int PageSize
+
 Member Functions
 * public override string ToString()
