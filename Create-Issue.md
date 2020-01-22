@@ -1,4 +1,3 @@
-# Issue
 ## Create an Issue Example
 ```c#
 //upload new issue
