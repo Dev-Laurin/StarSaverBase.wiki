@@ -48,3 +48,5 @@ SearchIssueDTO searchIssue = new SearchIssueDTO
     }
 };
 ```
+The above example searches for an issue that doesn't have an id of 122 and has "volatility" in its description. 
+
