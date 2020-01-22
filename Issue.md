@@ -92,20 +92,17 @@ Member Variables
 
 ## Update Issue 
 ```c# 
-private static UpdateIssueDTO GenerateTestUpdateIssueDTOInstance()
+UpdateIssueDTO updatedIssue = new UpdateIssueDTO
 {
-    return new UpdateIssueDTO
-    {
-        IssueNumber = 2,
-        SubmittedBy = _testUserID,
-        Subject = "Updated Subject",
-        Description = "Updated Description",
-        Status = "Open",
-        IssueTypeID = 1,
-        PriorityID = 1,
-        OrganizationID = 1,
-    };
-}
+    IssueNumber = 2,
+    SubmittedBy = _testUserID,
+    Subject = "Updated Subject",
+    Description = "Updated Description",
+    Status = "Open",
+    IssueTypeID = 1,
+    PriorityID = 1,
+    OrganizationID = 1,
+};
 ```
 ### UpdateIssueDTO Inheritance Tree
 * [DTOBase](#dtobase)
