@@ -13,7 +13,7 @@ UpdateIssueDTO updatedIssue = new UpdateIssueDTO
 };
 ```
 ### UpdateIssueDTO Inheritance Tree
-* [DTOBase](#dtobase)
+* [DTOBase](https://github.com/Dev-Laurin/StarSaverBase/wiki/Issue#dtobase)
   * [IssueDTOBase](#issuedtobase)
     * [UpdateIssueDTO](#updateissuedto)
       * [IssueDTOPropertiesBase](#issuedtopropertiesbase)
