@@ -1,6 +1,5 @@
 ## Example
 ```c#
-//upload new issue
 CreateIssueDTO createIssueDTO = new CreateIssueDTO()
 {
     ShouldSuppressEmailForCreateOperation = false,
