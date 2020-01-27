@@ -7,6 +7,7 @@ Member Variables
 * public string ReasonPhrase; 
 * public Version HTTPMessageVersion; 
 * public HttpResponseHeaders HTTPResponseHeaders; 
+
 Member Functions
 * public IssuetrakAPIResponse(IssuetrakAPIClient.ContentEncodings responseEncoding); 
 * public IssuetrakAPIClient.ContentEncodings responseEncoding, HttpResponseMessage httpResponseMessage); 
