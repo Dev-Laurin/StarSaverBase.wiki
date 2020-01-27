@@ -31,39 +31,39 @@ protected const string ErrorMessageResourceNameForPropertyExceedsMaxLength;
 ### IssueDTOBase<a name="issuedtobase"></a>
 Member Functions
 ```c#
-IssueDTOBase()
+IssueDTOBase(); 
 ```
 
 ### IssueDTOPropertiesBase<a name="issuedtopropertiesbase"></a>
 Member Variables
 ```c#
-public string SpecialFunction3
-public string SpecialFunction2
-public string SpecialFunction1
-public int DepartmentID
-public int ClassID
-public bool ShouldNeverSendEmailForIssue
-public int OrganizationID
-public int ProjectID
-public int SubStatusID
-public string NextActionTo
-public DateTime RequiredByDate
-public DateTime TargetDate
-public string AssignedTo
-public string SubmittedBy
-public string LocationID
-public int AssetNumber
-public int PriorityID
-public int IssueSubType4ID
-public int IssueSubType3ID
-public int IssueSubType2ID
-public int IssueSubTypeID
-public int IssueTypeID
-public bool IsDescriptionRichText
-public string Description
-public string Subject
-public string SpecialFunction4
-public string SpecialFunction5
+public string SpecialFunction3;
+public string SpecialFunction2; 
+public string SpecialFunction1;  
+public int DepartmentID; 
+public int ClassID; 
+public bool ShouldNeverSendEmailForIssue; 
+public int OrganizationID; 
+public int ProjectID; 
+public int SubStatusID; 
+public string NextActionTo; 
+public DateTime RequiredByDate; 
+public DateTime TargetDate; 
+public string AssignedTo; 
+public string SubmittedBy; 
+public string LocationID; 
+public int AssetNumber; 
+public int PriorityID; 
+public int IssueSubType4ID; 
+public int IssueSubType3ID; 
+public int IssueSubType2ID; 
+public int IssueSubTypeID; 
+public int IssueTypeID; 
+public bool IsDescriptionRichText; 
+public string Description; 
+public string Subject; 
+public string SpecialFunction4;  
+public string SpecialFunction5; 
 ```
 
 ### CreateIssueDTO<a name="createissuedto"></a>
