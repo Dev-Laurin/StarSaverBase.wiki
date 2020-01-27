@@ -68,10 +68,12 @@ public string SpecialFunction5;
 
 ### CreateIssueDTO<a name="createissuedto"></a>
 Member Variables
-* public bool ShouldSuppressEmailForCreateOperation
-* public List<CreateNoteWithIssueDTO> Notes
-* public List<CreateIssueUserDefinedFieldDTO> UserDefinedFields
-* public DateTime SubmittedDate
-* public string EnteredBy
-* public int SeverityID
+```c#
+public bool ShouldSuppressEmailForCreateOperation;
+public List<CreateNoteWithIssueDTO> Notes;
+public List<CreateIssueUserDefinedFieldDTO> UserDefinedFields;
+public DateTime SubmittedDate;
+public string EnteredBy;
+public int SeverityID;
+```
 
