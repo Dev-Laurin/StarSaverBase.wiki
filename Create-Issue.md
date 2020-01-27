@@ -78,7 +78,7 @@ public int SeverityID;
 ```
 ## Swagger API Docs (From IssueTrak)
 ### Executive Summary (Short version)
-Creates new issues and links any Note instances or User-defined Field instances. If a feature is deactivated you must pass the instance as a null. See here for a list of feature activations. On success the response body will represent the 32-bit integer value representing the ID of the newly-created Issue.   
+Creates new issues and links any Note instances or User-defined Field instances. If a feature is deactivated you must pass the instance as a null. See [here](#featureactivations) for a list of feature activations. On success the response body will represent the 32-bit integer value representing the ID of the newly-created Issue.   
 
 Response Status Codes:
 
@@ -100,7 +100,7 @@ For example, if a non-null value is provided for the "ClassID" property and the 
 
     The specified value for the 'ClassID' property is invalid because the 'Issue Classes' feature is not activated.
 
-CreateIssueDTO properties that depend on specific Issuetrak feature activation include:
+CreateIssueDTO properties that depend on specific Issuetrak feature activation include:<a name="featureactivations"></a>
 
     AssetNumber (depends on the "Activate Asset Management" setting)
     CauseID (depends on the "Causes" feature in Optional Fields)
