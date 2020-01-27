@@ -22,11 +22,12 @@ CreateIssueDTO createIssueDTO = new CreateIssueDTO()
          
 ### DTOBase<a name="dtobase"></a>
 Member Variables
-* protected const string ErrorMessageResourceNameForPropertyIsRequiredError;
-* protected const string ErrorMessageResourceNameForPropertyIsInvalidError;
-* protected const string ErrorMessageResourceNameForPropertyIsOutOfRangeError
-* protected const string ErrorMessageResourceNameForPropertyExceedsMaxLength
-
+```c#
+protected const string ErrorMessageResourceNameForPropertyIsRequiredError;
+protected const string ErrorMessageResourceNameForPropertyIsInvalidError;
+protected const string ErrorMessageResourceNameForPropertyIsOutOfRangeError
+protected const string ErrorMessageResourceNameForPropertyExceedsMaxLength
+```
 ### IssueDTOBase<a name="issuedtobase"></a>
 Member Functions
 * IssueDTOBase()
