@@ -85,7 +85,7 @@ Depending on the activation of Issuetrak application features, the only acceptab
 
 For example, if a non-null value is provided for the "ClassID" property and the "Use Issue Classes" feature is not activated, an error of the following form will be returned:
 
-The specified value for the 'ClassID' property is invalid because the 'Issue Classes' feature is not activated.
+    The specified value for the 'ClassID' property is invalid because the 'Issue Classes' feature is not activated.
 
 CreateIssueDTO properties that depend on specific Issuetrak feature activation include:
 
