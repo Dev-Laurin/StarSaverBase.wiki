@@ -25,8 +25,8 @@ Member Variables
 ```c#
 protected const string ErrorMessageResourceNameForPropertyIsRequiredError;
 protected const string ErrorMessageResourceNameForPropertyIsInvalidError;
-protected const string ErrorMessageResourceNameForPropertyIsOutOfRangeError
-protected const string ErrorMessageResourceNameForPropertyExceedsMaxLength
+protected const string ErrorMessageResourceNameForPropertyIsOutOfRangeError;
+protected const string ErrorMessageResourceNameForPropertyExceedsMaxLength; 
 ```
 ### IssueDTOBase<a name="issuedtobase"></a>
 Member Functions
