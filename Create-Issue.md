@@ -1,4 +1,4 @@
-## Example
+## Simple Example
 ```c#
 CreateIssueDTO createIssueDTO = new CreateIssueDTO()
 {
