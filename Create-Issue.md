@@ -129,8 +129,8 @@ The Swagger model schema specifies a zero default value, but this is a limitatio
 If the "Use SLAs" feature is active, a non-null, non-zero SeverityID value must be supplied.
 Request Properties:
 
-    The ShouldSuppressEmailForCreateOperation property value determines whether or not e-mail notifications will be sent by Issuetrak during the creation of this Issue. If 'false', e-mail notifications will be sent normally. If 'true', e-mail notifications will not be sent.
-    The CreatedBy property value must reference an existing, active User within the Issuetrak application.
+The ShouldSuppressEmailForCreateOperation property value determines whether or not e-mail notifications will be sent by Issuetrak during the creation of this Issue. If 'false', e-mail notifications will be sent normally. If 'true', e-mail notifications will not be sent.
+The CreatedBy property value must reference an existing, active User within the Issuetrak application.
 
 Response Status Codes:
 
