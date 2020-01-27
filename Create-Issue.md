@@ -77,6 +77,19 @@ public string EnteredBy;
 public int SeverityID;
 ```
 ## Swagger API Docs (From IssueTrak)
+### Executive Summary (Short version)
+Creates new issues and links any Note instances or User-defined Field instances. If a feature is deactivated you must pass the instance as a null. See here for a list of feature activations. On success the response body will represent the 32-bit integer value representing the ID of the newly-created Issue.   
+
+Response Status Codes:
+
+    Success: 201
+    Invalid Data: 400
+
+Response Class (Status 200)
+
+    int32 
+
+### Full version
 Method Summary:
 
 This API method creates a new Issue within the Issuetrak data store. The CreateIssueDTO object conveys the properties of the new Issue along with any Note instances or User-defined Field instances to be associated with the new Issue. If invalid data are supplied, an error message will be returned with a 400 HTTP status code.
