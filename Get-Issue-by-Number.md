@@ -4,7 +4,7 @@ int issueNumber = 101;
 bool shouldIncludeNotes = true; 
 var task = GetIssueForIssueNumberAsync(issueNumber, shouldIncludeNotes); 
 ```
-Function Stub
+## Function Stub
 ```c# 
 /////////////////////////////////////////////////////////////////////////////////
 /// <summary>   Gets an issue for issue number asynchronously. </summary>
