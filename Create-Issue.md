@@ -14,6 +14,62 @@ CreateIssueDTO createIssueDTO = new CreateIssueDTO()
     OrganizationID = 1
 };
 ```
+## Full Example
+```c#
+
+```
+## CreateIssueDTO Object
+```c#
+CreateIssueDTO createIssueDTO = new CreateIssueDTO()
+{
+"ShouldSuppressEmailForCreateOperation": true,
+"Notes": [
+    {
+    "CreatedDate": "string",
+    "CreatedBy": "string",
+    "NoteText": "string",
+    "IsPrivate": true,
+    "IsRichText": true
+    }
+],
+"UserDefinedFields": [
+    {
+    "UserDefinedFieldID": 0,
+    "Value": "string"
+    }
+],
+"SubmittedDate": "string",
+"EnteredBy": "string",
+"SeverityID": 0,
+"Subject": "string",
+"Description": "string",
+"IsDescriptionRichText": true,
+"IssueTypeID": 0,
+"IssueSubTypeID": 0,
+"IssueSubType2ID": 0,
+"IssueSubType3ID": 0,
+"IssueSubType4ID": 0,
+"PriorityID": 0,
+"AssetNumber": 0,
+"LocationID": "string",
+"SubmittedBy": "string",
+"AssignedTo": "string",
+"TargetDate": "string",
+"RequiredByDate": "string",
+"NextActionTo": "string",
+"SubStatusID": 0,
+"ProjectID": 0,
+"OrganizationID": 0,
+"ShouldNeverSendEmailForIssue": true,
+"ClassID": 0,
+"DepartmentID": 0,
+"SpecialFunction1": "string",
+"SpecialFunction2": "string",
+"SpecialFunction3": "string",
+"SpecialFunction4": "string",
+"SpecialFunction5": "string"
+}
+```
 ## Client API -- CreateIssueDTO Inheritance Tree
 * [DTOBase](#dtobase)
   * [IssueDTOBase](#issuedtobase)
@@ -153,55 +209,3 @@ Response Status Codes:
 Response Class (Status 200)
 
 int32 
-
-createIssueDTO
-```c#
-{
-"ShouldSuppressEmailForCreateOperation": true,
-"Notes": [
-    {
-    "CreatedDate": "string",
-    "CreatedBy": "string",
-    "NoteText": "string",
-    "IsPrivate": true,
-    "IsRichText": true
-    }
-],
-"UserDefinedFields": [
-    {
-    "UserDefinedFieldID": 0,
-    "Value": "string"
-    }
-],
-"SubmittedDate": "string",
-"EnteredBy": "string",
-"SeverityID": 0,
-"Subject": "string",
-"Description": "string",
-"IsDescriptionRichText": true,
-"IssueTypeID": 0,
-"IssueSubTypeID": 0,
-"IssueSubType2ID": 0,
-"IssueSubType3ID": 0,
-"IssueSubType4ID": 0,
-"PriorityID": 0,
-"AssetNumber": 0,
-"LocationID": "string",
-"SubmittedBy": "string",
-"AssignedTo": "string",
-"TargetDate": "string",
-"RequiredByDate": "string",
-"NextActionTo": "string",
-"SubStatusID": 0,
-"ProjectID": 0,
-"OrganizationID": 0,
-"ShouldNeverSendEmailForIssue": true,
-"ClassID": 0,
-"DepartmentID": 0,
-"SpecialFunction1": "string",
-"SpecialFunction2": "string",
-"SpecialFunction3": "string",
-"SpecialFunction4": "string",
-"SpecialFunction5": "string"
-}
-```
