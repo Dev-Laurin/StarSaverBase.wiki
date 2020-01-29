@@ -1,6 +1,6 @@
 * [Home](https://github.com/Dev-Laurin/StarSaverBase/wiki)
 * [IssueTrak](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak)
-  * [Getting Started](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak---Getting-Started)
+  * [Setup](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak---Getting-Started)
   * [Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Issue)
     * [Create Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Create-Issue)
     * [Update Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Update-Issue)
