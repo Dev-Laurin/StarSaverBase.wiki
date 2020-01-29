@@ -10,4 +10,6 @@
 ### Verbose (With Images)
 1. Download the Issuetrak sample code from their [website](https://helpcenter.issuetrak.com/home/2324-api-samples-overview). 
 2. Open a new console project (.NET) in Visual Studio.
+
 [[images/visual_studio_new_console_proj.png]]
+(Image1: A new C# Console Project in Visual Studio)
