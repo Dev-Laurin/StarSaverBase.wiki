@@ -4,7 +4,7 @@
 2. Open a new console project (.NET) in Visual Studio.
 3. Add Program.cs and AssemblyInfo.cs to the project. 
 4. Right click on Dependencies under the Solution Explorer and add the dll's from the sample code. 
-5. Run the program to see if the sample runs. 
+5. Install System.Configuration from the NuGet Package Manager. 
 6. Change the configuration values (APIVersion, APIKey, BaseApiurl). To test, directly change them in Program.cs, then use a configuration file like appsettings.json and load in the values so they are not uploaded to a remote repository. 
 7. Set runIteration to false inside the Execute() function and write your code there. 
 ### Verbose (With Images)
@@ -22,4 +22,13 @@
 4. Right click on Dependencies under the Solution Explorer and add the dll's from the sample code.
 
 [[images/right_click_dependencies]]
+(Image3: Menu for adding references to dependencies list.)
 [[images/browse_api_dlls]]
+(Image4: Browsing for the API DLLs)
+
+5. Install System.Configuration by going to Tools->NuGet Package Manager->Manage Packages. Under browse search for System.Configuration and install it into your project.
+
+[[images/find_nuget_package_manager]]
+(Image5: Tools menu expanded to find NuGet)
+[[images/nuget_window]]
+(Image6: Nuget Package Manager Window)
