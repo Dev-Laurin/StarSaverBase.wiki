@@ -13,3 +13,13 @@
 
 [[images/visual_studio_new_console_proj.png]]
 (Image1: A new C# Console Project in Visual Studio)
+
+3. Add Program.cs and AssemblyInfo.cs to the project and delete the pre-existing Program.cs that VS creates for you.
+
+[[images/add_files_to_proj]]
+(Image2: Add the sample files to the project.)
+
+4. Right click on Dependencies under the Solution Explorer and add the dll's from the sample code.
+
+[[images/right_click_dependencies]]
+[[images/browse_api_dlls]]
