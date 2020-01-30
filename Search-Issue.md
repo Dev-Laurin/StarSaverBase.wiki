@@ -1,4 +1,4 @@
-## Example
+## Simple Example
 This example searches for an issue that doesn't have an id of 122 and has "volatility" in its description. 
 ```c#
 SearchIssueDTO searchIssue = new SearchIssueDTO
@@ -49,6 +49,35 @@ SearchIssueDTO searchIssue = new SearchIssueDTO
     }
 };
 ```
+## SearchIssueDTO Object
+```c#
+{
+  "CanIncludeNotes": true,
+  "QuerySetDefinitions": [
+    {
+      "QuerySetIndex": 0,
+      "QuerySetOperator": 0,
+      "QuerySetExpressions": [
+        {
+          "QueryExpressionOperator": 0,
+          "QueryExpressionOperation": 0,
+          "FieldName": "string",
+          "FieldFilterValue1": "string",
+          "FieldFilterValue2": "string"
+        }
+      ]
+    }
+  ],
+  "QueryOrderingDefinitions": [
+    {
+      "QueryOrderingDirection": 0,
+      "FieldName": "string"
+    }
+  ],
+  "PageIndex": 0,
+  "PageSize": 0
+}
+```
 ## Client API -- SearchIssueDTO Inheritance Tree
 * [DTOBase](https://github.com/Dev-Laurin/StarSaverBase/wiki/Create-Issue#dtobase) 
   * [SearchQueryDTOBase](#searchquerydtobase)
@@ -56,14 +85,19 @@ SearchIssueDTO searchIssue = new SearchIssueDTO
 
 ### SearchIssueDTO<a name="searchissuedto"></a>
 Member Variables
-* public bool CanIncludeNotes
+```c#
+public bool CanIncludeNotes;
+```
 
 ### SearchQueryDTOBase<a name="searchquerydtobase"></a>
 Member Variables
-* public List<SearchQuerySetDTO> QueryingOrderingDefinitions
-* public List<SearchQueryOrderingDTO> QueryOrderingDefinitions
-* public int PageIndex
-* public int PageSize
-
+```c#
+public List<SearchQuerySetDTO> QueryingOrderingDefinitions; 
+public List<SearchQueryOrderingDTO> QueryOrderingDefinitions; 
+public int PageIndex;
+public int PageSize;
+```
 Member Functions
-* public override string ToString()
+```c#
+public override string ToString(); 
+```
