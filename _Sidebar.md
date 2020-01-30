@@ -3,6 +3,7 @@
 * [Github Wiki - Add Images](https://github.com/Dev-Laurin/StarSaverBase/wiki/Github-Wiki----Add-Images)
 * [IssueTrak](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak)
   * [Installation](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak-Installation)
+  * [Get Started](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak----Getting-Started)
   * [Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Issue)
     * [Create Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Create-Issue)
     * [Update Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Update-Issue)
