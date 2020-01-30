@@ -103,7 +103,9 @@ Depending on the activation of Issuetrak application features, the only acceptab
 
 For example, if a non-null value is provided for the "ClassID" property and the "Use Issue Classes" feature is not activated, an error of the following form will be returned:
 
+```
 The specified value for the 'ClassID' property is invalid because the 'Issue Classes' feature is not activated.
+```
 
 UpdateIssueDTO properties that depend on specific Issuetrak feature activation include:
 
@@ -151,7 +153,7 @@ If the "Use SLAs" feature is active, a non-null, non-zero SeverityID value must 
 
 Request Properties:
 
-    The ShouldSuppressEmailForUpdateOperation property determines whether or not e-mail notifications will be sent by Issuetrak during the update of this Issue. If 'false', e-mail notifications will be sent normally. If 'true', e-mail notifications will not be sent.
+The ShouldSuppressEmailForUpdateOperation property determines whether or not e-mail notifications will be sent by Issuetrak during the update of this Issue. If 'false', e-mail notifications will be sent normally. If 'true', e-mail notifications will not be sent.
 
 Response Status Codes:
 
