@@ -15,7 +15,7 @@
     <add key="username" value="UserName"/>  
 </appSettings>
 ```
-8. Write your code in the UFII Execute function.  
+8. Installation complete. [Get Started](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak----Getting-Started)
 ### Verbose (With Images)
 1. Download the Issuetrak sample code from their [website](https://helpcenter.issuetrak.com/home/2324-api-samples-overview). 
 2. Open a new console project (.NET) in Visual Studio.
@@ -58,4 +58,4 @@
     <add key="username" value="UserName"/>  
 </appSettings>
 ```
-8. Write your code in UFII's Execute function. 
+8. Installation complete. [Get Started](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak----Getting-Started)
