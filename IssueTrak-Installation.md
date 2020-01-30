@@ -39,3 +39,13 @@
 (Image7: Add new files to a project.)
 [[images/find_app_config.png]]
 (Image8: Add Application Configuration file.)
+
+7. In the App.config file type your values for the API url, API Version, API Key, and any others in the following format: 
+```xml 
+<appSettings>
+    <add key="url" value="http://www.google.com"/>
+    <add key="apiVersion" value="1"/>
+    <add key="apiKey" value="somelongstringhere"/>
+    <add key="username" value="UserName"/>  
+</appSettings>
+```
