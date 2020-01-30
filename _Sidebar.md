@@ -7,3 +7,4 @@
     * [Search Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Search-Issue)
     * [Get Issue By Number](https://github.com/Dev-Laurin/StarSaverBase/wiki/Get-Issue-by-Number)
 * [Flask](https://github.com/Dev-Laurin/StarSaverBase/wiki/Flask)
+* [Github Wiki](https://github.com/Dev-Laurin/StarSaverBase/wiki/Flask)
