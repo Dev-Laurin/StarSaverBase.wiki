@@ -2,7 +2,7 @@
 ### Shortened Version
 1. Download the Issuetrak sample code from their [website](https://helpcenter.issuetrak.com/home/2324-api-samples-overview). 
 2. Open a new console project (.NET) in Visual Studio.
-3. Add Program.cs and AssemblyInfo.cs to the project. 
+3. Add Program.cs and UFII.cs to the project. 
 4. Right click on Dependencies under the Solution Explorer and add the dll's from the sample code. 
 5. Install System.Configuration from the NuGet Package Manager. 
 6. Add a new App.config file to the project. 
@@ -58,3 +58,4 @@
     <add key="username" value="UserName"/>  
 </appSettings>
 ```
+8. Write your code in UFII's Execute function. 
