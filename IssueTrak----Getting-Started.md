@@ -2,6 +2,8 @@ After installing the sample files and Issuetrak Client API and dependencies, era
 
 When using the Issuetrak API Client in .Net you'll make a client, issue a request, catch exceptions, and check if your request was successful. 
 
+This example is synchronous. For an asynchronous example please refer here: [Await Async Tasks](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/await)
+
 ## Example
 ```c#
 //upload new issue
