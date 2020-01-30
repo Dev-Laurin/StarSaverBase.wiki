@@ -40,7 +40,7 @@
 [[images/find_app_config.png]]
 (Image8: Add Application Configuration file.)
 
-7. In the App.config file type your values for the API url, API Version, API Key, and any others in the following format: 
+7. In the App.config file type your values for the API url, API Version, API Key, and any others in the following format. 
 ```xml 
 <appSettings>
     <add key="url" value="http://www.google.com"/>
