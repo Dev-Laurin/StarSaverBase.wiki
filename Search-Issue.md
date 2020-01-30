@@ -157,16 +157,16 @@ Each ReadIssueDTO response instance will contain a collection of ReadIssueUserDe
 When retrieving an Issue using the API, no special character decoding (e.g., HTML decoding < as ) is performed. Therefore, please note that the Subject, Description, and NoteText returned via the API method represents the text as stored within the Issuetrak database. Thus, when retrieving an Issue created through the Issuetrak web interface where HTML encoding of the Subject, Description, and NoteText are performed, the API consumer may desire to perform additional client-side decoding.
 Response Properties:
 
-    The IsPageIndexZeroBased property value is always true. This property is included for use in future API versions.
-    The PageIndex property value indicates the index for the page of results within the PageSize window of all results.
-    The CountForPage property value indicates the number or results included for the current page.
-    The PageSize property value indicates the number of results to include for each results page.
-    The TotalCount property value is the number of results for the specified query.
-    The Collection property is an array containing the ReadIssueDTO instances.
-    The Notes property represents the collection of ReadNoteDTO instances for the Issue.
-    The UserDefinedFields property represents the collection of ReadIssueUserDefinedFieldDTO instances for the Issue.
-    The ExtensionData property is not used in version 1 of the API.
-    The Metadata property provides a key/value collection of additional data about the API operation and/or the response body.
+* The IsPageIndexZeroBased property value is always true. This property is included for use in future API versions.
+* The PageIndex property value indicates the index for the page of results within the PageSize window of all results.
+* The CountForPage property value indicates the number or results included for the current page.
+* The PageSize property value indicates the number of results to include for each results page.
+* The TotalCount property value is the number of results for the specified query.
+* The Collection property is an array containing the ReadIssueDTO instances.
+* The Notes property represents the collection of ReadNoteDTO instances for the Issue.
+* The UserDefinedFields property represents the collection of ReadIssueUserDefinedFieldDTO instances for the Issue.
+* The ExtensionData property is not used in version 1 of the API.
+* The Metadata property provides a key/value collection of additional data about the API operation and/or the response body.
 
 Response Status Codes:
 
