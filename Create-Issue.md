@@ -16,7 +16,6 @@ CreateIssueDTO createIssueDTO = new CreateIssueDTO()
 ```
 ## CreateIssueDTO Object
 ```c#
-CreateIssueDTO createIssueDTO = new CreateIssueDTO()
 {
     "ShouldSuppressEmailForCreateOperation": true,
     "Notes": [
