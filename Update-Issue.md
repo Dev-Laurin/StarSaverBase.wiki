@@ -14,7 +14,6 @@ UpdateIssueDTO updatedIssue = new UpdateIssueDTO
 ```
 ## UpdateIssueDTO Object
 ```c#
-UpdateIssueDTO updatedIssue = new UpdateIssueDTO
 {
   "IssueNumber": 0,
   "IssueSolution": "string",
