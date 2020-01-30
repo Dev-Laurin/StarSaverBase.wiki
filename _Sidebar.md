@@ -1,4 +1,6 @@
 * [Home](https://github.com/Dev-Laurin/StarSaverBase/wiki)
+* [Flask](https://github.com/Dev-Laurin/StarSaverBase/wiki/Flask)
+* [Github Wiki - Add Images](https://github.com/Dev-Laurin/StarSaverBase/wiki/Github-Wiki----Add-Images)
 * [IssueTrak](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak)
   * [Installation](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak-Installation)
   * [Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Issue)
@@ -6,5 +8,3 @@
     * [Update Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Update-Issue)
     * [Search Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Search-Issue)
     * [Get Issue By Number](https://github.com/Dev-Laurin/StarSaverBase/wiki/Get-Issue-by-Number)
-* [Flask](https://github.com/Dev-Laurin/StarSaverBase/wiki/Flask)
-* [Github Wiki - Add Images](https://github.com/Dev-Laurin/StarSaverBase/wiki/Github-Wiki----Add-Images)
