@@ -5,8 +5,17 @@
 3. Add Program.cs and AssemblyInfo.cs to the project. 
 4. Right click on Dependencies under the Solution Explorer and add the dll's from the sample code. 
 5. Install System.Configuration from the NuGet Package Manager. 
-6. Change the configuration values (APIVersion, APIKey, BaseApiurl). To test, directly change them in Program.cs, then use a configuration file like appsettings.json and load in the values so they are not uploaded to a remote repository. 
-7. Set runIteration to false inside the Execute() function and write your code there. 
+6. Add a new App.config file to the project. 
+7. Change the configuration values (APIVersion, APIKey, BaseApiurl) via the following format in App.config. 
+ ```xml 
+<appSettings>
+    <add key="url" value="http://www.google.com"/>
+    <add key="apiVersion" value="1"/>
+    <add key="apiKey" value="somelongstringhere"/>
+    <add key="username" value="UserName"/>  
+</appSettings>
+```
+8. Write your code in the UFII Execute function.  
 ### Verbose (With Images)
 1. Download the Issuetrak sample code from their [website](https://helpcenter.issuetrak.com/home/2324-api-samples-overview). 
 2. Open a new console project (.NET) in Visual Studio.
