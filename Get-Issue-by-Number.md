@@ -1,8 +1,12 @@
 ## Simple Example
 ```c# 
-int issueNumber = 101; 
-bool shouldIncludeNotes = true; 
-var task = GetIssueForIssueNumberAsync(issueNumber, shouldIncludeNotes); 
+//retrieve the created issue. 
+int id = 101; 
+bool shouldIncludeNotes = false; 
+Task.Run(async () =>
+{
+    await GetIssueForIssueNumberAsync(id, shouldIncludeNotes);
+}).Wait(); 
 ```
 ## Issue Object Returned
 ```c#
