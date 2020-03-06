@@ -7,7 +7,7 @@ Gitignore seems to be ignored
 
 > Then run the following commands from the top folder of your Git repository:
 
-> git rm -r --cached .
-> git add .
-> git commit -m "fixed untracked files"
+`git rm -r --cached .`
+`git add .`
+`git commit -m "fixed untracked files"`
 
