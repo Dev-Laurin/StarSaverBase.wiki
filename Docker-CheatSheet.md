@@ -2,6 +2,7 @@
 `docker images`
 
 **Run a container (-i & -t gives interactive shell) **
+
 `docker run -it containerName`
 Example: 
 `docker run -it ubuntu`
