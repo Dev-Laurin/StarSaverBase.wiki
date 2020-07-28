@@ -30,11 +30,10 @@ Example:
 
 Example:
 
-Given:     
-
-CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                      PORTS               NAMES
-d9b100f2f636        ubuntu              "/bin/bash"         About an hour ago   Exited (0) 10 minutes ago         sharp_volhard
-
+| CONTAINER ID  | IMAGE | COMMAND | CREATED | STATUS | PORTS | NAMES |
+|---|---|---|---|---|---|---|
+| d9b100f2f636 | ubuntu | "/bin/bash" | About an hour ago | Exited (0) 10 minutes ago |   | sharp_volhard |
+                                    
 `docker start d9b100f2f636`
 
 OR
