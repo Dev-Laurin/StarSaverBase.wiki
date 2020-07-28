@@ -1,27 +1,42 @@
 **View images on your computer**
+
 `docker images`
 
-**Run a container (-i & -t gives interactive shell) **
+
+**Run a container (-i & -t gives interactive shell)**
 
 `docker run -it containerName`
+
 Example: 
+
 `docker run -it ubuntu`
 
+
 **View active containers**
-docker ps
+
+`docker ps`
 
 **View all containers**
-docker ps -a
 
-View latest container created 
+`docker ps -a`
+
+**View latest container created**
+
 `docker ps -l`
 
 **Start a container**
-docker start containerIDOrName
+
+`docker start containerIdOrName`
+
 Example:
-Given:     CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                      PORTS               NAMES
-    d9b100f2f636        ubuntu              "/bin/bash"         About an hour ago   Exited (0) 10 minutes ago                       sharp_volhard
+
+Given:     
+
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS                      PORTS               NAMES
+d9b100f2f636        ubuntu              "/bin/bash"         About an hour ago   Exited (0) 10 minutes ago         sharp_volhard
 
 `docker start d9b100f2f636`
+
 OR
+
 `docker start sharp_volhard`
