@@ -57,3 +57,20 @@ You can give the container a name with --name and have it remove itself when sto
 
 -m (commit message) 
 -a (specify author)
+
+## Push Docker Image to Repo
+### Login to Docker Hub
+
+`docker login -u docker-registry-username`
+
+ Note: If your Docker registry username is different from the local username you used to create the image, you will have to tag your image with your registry username. For the example given in the last step, you would type:
+
+`docker tag sammy/ubuntu-nodejs docker-registry-username/ubuntu-nodejs`
+
+### Push your image
+
+`docker push docker-registry-username/docker-image-name`
+
+## Pull an image
+
+`docker pull sammy/ubuntu-nodejs`
