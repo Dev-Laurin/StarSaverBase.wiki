@@ -39,3 +39,14 @@ Example:
 OR
 
 `docker start sharp_volhard`
+
+**Creating a new container**
+You can give the container a name with --name and have it remove itself when stopped with --rm
+
+**Stop a container**
+
+`docker stop sharp_volhard`
+
+**Delete a container**
+
+`docker rm sharp_volhard`
