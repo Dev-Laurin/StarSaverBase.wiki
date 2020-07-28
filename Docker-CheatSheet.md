@@ -50,3 +50,10 @@ You can give the container a name with --name and have it remove itself when sto
 **Delete a container**
 
 `docker rm sharp_volhard`
+
+**Commit changes in container to a docker image**
+
+`docker commit -m "What you did to the image" -a "Author Name" container_id repository/new_image_name`
+
+-m (commit message) 
+-a (specify author)
