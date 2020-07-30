@@ -12,3 +12,4 @@
     * [Update Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Update-Issue)
     * [Search Issue](https://github.com/Dev-Laurin/StarSaverBase/wiki/Search-Issue)
     * [Get Issue By Number](https://github.com/Dev-Laurin/StarSaverBase/wiki/Get-Issue-by-Number)
+* [Python Virtual Environments](https://github.com/Dev-Laurin/StarSaverBase/wiki/Python)
