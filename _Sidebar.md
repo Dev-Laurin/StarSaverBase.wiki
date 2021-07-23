@@ -16,4 +16,4 @@
 * [Python Virtual Environments](https://github.com/Dev-Laurin/StarSaverBase/wiki/Python)
 * [Unity](https://github.com/Dev-Laurin/StarSaverBase/wiki/Unity)
   * [Window Layout Error](https://github.com/Dev-Laurin/StarSaverBase/wiki/Unity-Window-Layout-stops-Unity-from-loading)
-  * [Editor Error Tips]()
+  * [Editor Error Tips](https://github.com/Dev-Laurin/StarSaverBase/wiki/Unity-Tips)
