@@ -4,6 +4,7 @@
 * [Github](https://github.com/Dev-Laurin/StarSaverBase/wiki/Gitignore)
   * [Images In Wiki](https://github.com/Dev-Laurin/StarSaverBase/wiki/Github-Wiki----Add-Images)
   * [gitignore](https://github.com/Dev-Laurin/StarSaverBase/wiki/Gitignore)
+  * [manual merge with UI](https://github.com/Dev-Laurin/StarSaverBase/wiki/Use-UI-to-git-merge-manually)
 * [IssueTrak](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak)
   * [Installation](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak-Installation)
   * [Get Started](https://github.com/Dev-Laurin/StarSaverBase/wiki/IssueTrak----Getting-Started)
